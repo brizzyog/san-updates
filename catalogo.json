@@ -3842,8 +3842,8 @@
         {
           "caminho": "extensoes/San/TransicoesPainel.dll",
           "destino": "ext",
-          "sha256": "053DA2DCE5ED2E525000D3D6763FC15C1497AEFCA855D7A920351809464C08CA",
-          "tamanho": 3177472
+          "sha256": "BA607B2D8A771E75F6B6B496421598A3762124067A13CCE17BAD7B97703C288D",
+          "tamanho": 3174400
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3852,7 +3852,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-28"
+      "data": "2026-11-29"
     },
     {
       "id": "arsenal",
@@ -4178,7 +4178,7 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "8C038950D306DAA74A28DC5AF7D6ED0CD58E77C0BAA9BB5EFA062B70DF3D7E64",
+        "sha256": "1522EAD16650CFCD33C0821C2055C8268146FEF28881E06584096BC122E1CFD1",
         "tamanho": 2982400
       },
       {
@@ -4189,5 +4189,5 @@
       }
     ]
   },
-  "gerado": "2026-11-29 01:48"
+  "gerado": "2026-11-29 03:09"
 }
