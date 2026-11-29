@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "arsenal-menus-29-11",
+      "data": "2026-11-29",
+      "titulo": "Arsenal: menus novos e mais rápido",
+      "titulo_en": "Arsenal: new menus and faster",
+      "texto": "Menus novos em Ferramentas e Canais. A aba Canais lê os canais bem mais rápido. Também entraram o tom dos roteiros de cada canal, o roteiro sem lacunas na fala, o filme longo menor e com capítulos dentro do vídeo, as imagens das cenas conferidas e enquadradas no assunto, os Shorts do lote montados em pé e o país digitado no Caçador global.",
+      "texto_en": "New menus in Tools and Channels. The Channels tab reads channels much faster. Also in: each channel's script tone, scripts with no gaps in the speech, smaller long films with chapters inside the video, scene images checked and framed on the subject, batch Shorts built upright and a typed country in the Global hunter."
+    },
+    {
       "id": "transicoes-painel-29-11",
       "data": "2026-11-29",
       "titulo": "Transições san: o painel que põe a transição no corte",
@@ -3929,8 +3937,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "4D7AF8B8B70D43E40E1F9CFD188CAC5216D73094861AEBD34CA3F6450FC19E37",
-          "tamanho": 1546752
+          "sha256": "CC5C403717361AC9F4A234F93ADDDC671868123C76FDF2E93B7304C83337957A",
+          "tamanho": 1565696
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -4019,8 +4027,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Painel.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "81D566F1F19F0CF1729C52CF8425631145C4C8AC89A519F9524F4AA3DF60C63D",
-          "tamanho": 1285632
+          "sha256": "945D403BE5670E6B8F241058B196114D162A1F1B95EA68268AAC79A4B8569250",
+          "tamanho": 1290240
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Postar.dll",
@@ -4089,7 +4097,7 @@
           "tamanho": 160216
         }
       ],
-      "data": "2026-11-28"
+      "data": "2026-11-29"
     },
     {
       "id": "prompter",
@@ -4178,7 +4186,7 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "1522EAD16650CFCD33C0821C2055C8268146FEF28881E06584096BC122E1CFD1",
+        "sha256": "3837D41CB3FAAF4B468EB77B4DC1928CAA14CE038C68FF95123C6149A08B5588",
         "tamanho": 2982400
       },
       {
@@ -4189,5 +4197,5 @@
       }
     ]
   },
-  "gerado": "2026-11-29 03:09"
+  "gerado": "2026-11-29 13:34"
 }
