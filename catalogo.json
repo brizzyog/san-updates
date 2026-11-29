@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "transicoes-painel-29-11",
+      "data": "2026-11-29",
+      "titulo": "Transições san: o painel que põe a transição no corte",
+      "titulo_en": "Transições san: the panel that puts the transition on the cut",
+      "texto": "Extensão nova (VEGAS 2026+): escolha a transição e clique em Pôr no corte. Ela entra num adjustment event centrado no corte, no tempo certo de cada uma, com o som numa trilha própria (em cima ou embaixo). Tem favoritas, recentes, mais rápida/devagar, Arrumar e cenas neutras nas miniaturas (ou uma imagem sua). As Transições San chegaram a 45 e agora também funcionam como efeito de vídeo.",
+      "texto_en": "New extension (VEGAS 2026+): pick a transition and click Put on the cut. It goes into an adjustment event centred on the cut, at each one's right length, with the sound on its own track (top or bottom). It has favorites, recent, faster/slower, Fix and neutral thumbnail scenes (or your own image). San Transitions reached 45 and now also work as a video effect."
+    },
+    {
       "id": "manual-visual-san-28-11",
       "data": "2026-11-28",
       "titulo": "Manual com a cara das extensões",
@@ -3712,10 +3720,10 @@
       "dados": [
         "TransicoesSan"
       ],
-      "resumo": "31 transições próprias num item só: de filme (Film Roll, luz vazada, queima…), de anime, de VHS e modernas (papel rasgado, neon, tinta, giro 3D…).",
-      "resumo_en": "31 transitions of their own in one item: film (Film Roll, light leak, burn…), anime, VHS and modern (torn paper, neon, ink, 3D spin…).",
-      "descricao": "Vinte e uma transições próprias, fora do GL Transition, todas num item só (\"Transições San\") na janela de Transições. De filme: Film Roll, Film Strip, Film Slip, Fita Dividida, Folha de Contato, Negativo, Projetor Antigo, Polaroid, Leader de Filme (3-2-1), Impacto, Luz Vazada e Queima de Filme. De anime: Linhas de Velocidade, Quadro de Impacto, Corte de Espada, Vidro Quebrado, Painéis de Mangá e Pincelada. De VHS e TV: VHS Rebobinar, Chiado de TV e TV de Tubo. Cada variação (direção, cor, estilo) aparece como miniatura pronta para arrastar, e o ajuste \"Transição\" troca entre elas. Funcionam com transparência e em vídeo vertical.",
-      "descricao_en": "Twenty-one transitions of their own, separate from GL Transition, all in one item (\"San Transitions\") in the Transitions window. Film: Film Roll, Film Strip, Film Slip, Split Film, Contact Sheet, Negative, Old Projector, Polaroid, Film Leader (3-2-1), Impact, Light Leak and Film Burn. Anime: Speed Lines, Impact Frame, Sword Slash, Shattered Glass, Manga Panels and Brush Stroke. VHS and TV: VHS Rewind, TV Static and CRT TV. Each variation (direction, colour, style) shows up as a ready thumbnail to drag, and the \"Transition\" setting switches between them. They work with transparency and vertical video.",
+      "resumo": "45 transições próprias num item só: de filme (Film Roll, luz vazada, Luz de Filme 16mm…), de anime, de VHS e modernas (papel rasgado, neon, tinta, giro 3D…). Também como efeito de vídeo.",
+      "resumo_en": "45 transitions of their own in one item: film (Film Roll, light leak, 16mm film light…), anime, VHS and modern (torn paper, neon, ink, 3D spin…). Also as a video effect.",
+      "descricao": "Quarenta e cinco transições próprias, fora do GL Transition, todas num item só (\"Transições San\"). De filme: Film Roll, Film Strip, Film Slip, Fita Dividida, Folha de Contato, Negativo, Projetor Antigo, Polaroid, Leader de Filme, Queima de Filme, Rolo de Filme 3D, Fita Girando, Film Roll com Luz e Luz de Filme 16mm. De luz: Luz Vazada, Flash Neon, Flare Anamórfico, Brilho de Sonho e Explosão de Luz. De anime: Impacto, Linhas de Velocidade, Quadro de Impacto, Corte de Espada, Vidro Quebrado, Painéis de Mangá e Pincelada. De papel e tinta: Papel Rasgado, Papel Queimando, Rasgos com Luz e Tinta. De VHS e TV: VHS Rebobinar, Chiado de TV, TV de Tubo e Datamosh. De movimento: Esticar com Luz, Vidro em Formas, Piscar, Lente, Giro 3D, Grade, Líquido, Persianas, Caleidoscópio, Eco e Pontos. Funciona na janela de Transições (cada variação como miniatura pronta) e também como efeito de vídeo num adjustment event atravessando o corte (VEGAS 2026+), que é o que o painel Transições san usa.",
+      "descricao_en": "Forty-five transitions of their own, separate from GL Transition, all in one item (\"San Transitions\"): film (Film Roll, Film Strip, 16mm film light and more), light (light leak, neon, anamorphic flare, dream glow, light burst), anime (impact, speed lines, sword slash, shattered glass, manga panels, brush), paper and ink, VHS and TV, and motion (stretch, lens, 3D spin, grid, liquid, blinds, kaleidoscope, echo, dots). Works in the Transitions window (every variation as a ready thumbnail) and also as a video effect on an adjustment event across the cut (VEGAS 2026+), which is what the Transições san panel uses.",
       "onde": "Transições › Transições San",
       "onde_en": "Transitions › San Transitions",
       "atalhos": [
@@ -3748,7 +3756,13 @@
       ],
       "aviso": "É um plugin: o Windows pede permissão de administrador para instalar (só nessa hora).",
       "aviso_en": "It's a plugin: Windows asks for administrator permission to install it (only at that moment).",
-      "combina": [],
+      "combina": [
+        {
+          "id": "transicoespainel",
+          "porque": "O painel põe a transição no corte já no tempo certo e com o som junto.",
+          "porque_en": "The panel puts the transition on the cut at the right length with the sound along."
+        }
+      ],
       "arquivos": [
         {
           "caminho": "transicoes/TransicoesSan.ofx.bundle/Contents/Resources/com.slayersan.trans.png",
@@ -3759,8 +3773,83 @@
         {
           "caminho": "transicoes/TransicoesSan.ofx.bundle/Contents/Win64/TransicoesSan.ofx",
           "destino": "ofx",
-          "sha256": "49BC1BD8F8674D61EC339DA25482262A6B54F78E56F4A10159C8A0AAB3FB51B9",
-          "tamanho": 664064
+          "sha256": "AF1EC7551452A43BAA4106D7D81D8D56988995DBFE05BAFCC8BCCF707D0461FB",
+          "tamanho": 666624
+        }
+      ],
+      "data": "2026-11-28"
+    },
+    {
+      "id": "transicoespainel",
+      "nome": "Transições san",
+      "versao": "1.0.0",
+      "cor": "#ff8a14",
+      "dados": [
+        "TransicoesSan"
+      ],
+      "combina": [
+        {
+          "id": "transicoes",
+          "porque": "O painel usa as Transições San: instale as duas.",
+          "porque_en": "The panel uses San Transitions: install both."
+        }
+      ],
+      "resumo": "Painel que põe as Transições San no corte num clique: adjustment event centrado no corte, no tempo ideal de cada uma, com o som numa trilha própria.",
+      "resumo_en": "Panel that puts San Transitions on the cut in one click: an adjustment event centred on the cut, at each one's ideal length, with the sound on its own track.",
+      "descricao": "Escolha a transição na grade (miniaturas animadas, busca, categorias, favoritas e recentes) e clique em Pôr no corte: ela entra num adjustment event centrado no corte mais perto da agulha, no tempo ideal dela, e o som vai na trilha \"SFX Transições\" (em cima ou embaixo, você escolhe) com a pancada bem no corte. Ajustar muda a variação, o som (3 por transição) e o tempo, que fica guardado. Mais rápida e Mais devagar mexem nas selecionadas mantendo o corte no meio; Arrumar confere o projeto todo. As miniaturas podem usar 5 cenas prontas ou uma imagem sua. Precisa do VEGAS Pro 2026 ou mais novo e das Transições San.",
+      "descricao_en": "Pick a transition in the grid (animated thumbnails, search, categories, favorites and recent) and click Put on the cut: it goes into an adjustment event centred on the cut nearest the playhead, at its ideal length, and the sound goes on the \"SFX Transições\" track (top or bottom, your choice) with the hit right on the cut. Adjust changes the variation, the sound (3 per transition) and the length, which is remembered. Faster and Slower change the selected ones keeping the cut in the middle; Fix checks the whole project. Thumbnails can use 5 ready scenes or your own image. Needs VEGAS Pro 2026 or newer and San Transitions.",
+      "onde": "Exibir › Extensões › Transições san",
+      "onde_en": "View › Extensions › Transições san",
+      "atalhos": [
+        [
+          "Duplo clique ou Enter",
+          "põe no corte"
+        ],
+        [
+          "Setas",
+          "andam na grade"
+        ],
+        [
+          "F",
+          "favorita"
+        ],
+        [
+          "Atalho do VEGAS",
+          "Transições san: aplicar a última transição no corte"
+        ]
+      ],
+      "atalhos_en": [
+        [
+          "Double-click or Enter",
+          "puts it on the cut"
+        ],
+        [
+          "Arrows",
+          "move in the grid"
+        ],
+        [
+          "F",
+          "favorite"
+        ],
+        [
+          "VEGAS shortcut",
+          "Transições san: apply the last transition on the cut"
+        ]
+      ],
+      "aviso": "Só no VEGAS Pro 2026 ou mais novo (o 22 não tem adjustment event). Os sons das transições não vêm junto por enquanto: sem eles a transição entra sem som.",
+      "aviso_en": "VEGAS Pro 2026 or newer only (22 has no adjustment events). The transition sounds are not included yet: without them the transition goes in without sound.",
+      "arquivos": [
+        {
+          "caminho": "extensoes/San/TransicoesPainel.dll",
+          "destino": "ext",
+          "sha256": "053DA2DCE5ED2E525000D3D6763FC15C1497AEFCA855D7A920351809464C08CA",
+          "tamanho": 3177472
+        },
+        {
+          "caminho": "extensoes/San.dll",
+          "destino": "ext",
+          "sha256": "31125E6C34A2DEB7A0FFCE26793F585FA105AFC1A548D943CD9AC0D137AE2282",
+          "tamanho": 11264
         }
       ],
       "data": "2026-11-28"
@@ -3840,8 +3929,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "022C489CB63898D162BAE1A8E86B283703B97B0E39FDD7614317C793393C5E88",
-          "tamanho": 1549312
+          "sha256": "4D7AF8B8B70D43E40E1F9CFD188CAC5216D73094861AEBD34CA3F6450FC19E37",
+          "tamanho": 1546752
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -4089,7 +4178,7 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "BA0B23C446D26BAF41F974F68BA77485F4A3A5FFDA8403D2F9580416E77989D7",
+        "sha256": "8C038950D306DAA74A28DC5AF7D6ED0CD58E77C0BAA9BB5EFA062B70DF3D7E64",
         "tamanho": 2982400
       },
       {
@@ -4100,5 +4189,5 @@
       }
     ]
   },
-  "gerado": "2026-11-28 15:04"
+  "gerado": "2026-11-29 01:48"
 }
