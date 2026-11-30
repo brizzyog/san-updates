@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "arsenal-busca-discord-30-11",
+      "data": "2026-11-30",
+      "titulo": "Arsenal: busca mais limpa e Discord em 20 MB",
+      "titulo_en": "Arsenal: cleaner search and Discord at 20 MB",
+      "texto": "A busca (Ctrl+K) abre só com as ferramentas recentes e acha pelo nome. No Converter, o Discord agora sai com até 20 MB, com escolha de 10 MB (grátis), 20 MB ou 50 MB (Nitro).",
+      "texto_en": "Search (Ctrl+K) opens with just your recent tools and finds by name. In Convert, Discord now comes out at up to 20 MB, with a choice of 10 MB (free), 20 MB or 50 MB (Nitro)."
+    },
+    {
       "id": "arsenal-menus-29-11",
       "data": "2026-11-29",
       "titulo": "Arsenal: menus novos e mais rápido",
@@ -3937,8 +3945,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "CC5C403717361AC9F4A234F93ADDDC671868123C76FDF2E93B7304C83337957A",
-          "tamanho": 1565696
+          "sha256": "43B761B9A8CD9B6683571CFDD50F7FF5A726DE65A24FA7F1BA0467E7ACED50A3",
+          "tamanho": 1567232
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -3967,7 +3975,7 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Claude.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "3D16722A59B46B6469B55B6972678C707E3A08C6F8CC794E0AEC97FE819087A6",
+          "sha256": "F1D9A3A4B0757229C62E6F0060D6FE7A433FBC6968A6CDC8D70968260F1412BA",
           "tamanho": 547840
         },
         {
@@ -4003,8 +4011,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Estudio.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "22F51BACE5D6F13DF6D7DF40C10CF365DE18667C26D1EACEE8BCCDCD7236DC8E",
-          "tamanho": 5476352
+          "sha256": "FD1D23A5A41925AA854CD5E6E43BC43B94BEBAB08562E6375C19EB7C8F57829F",
+          "tamanho": 5478912
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Fala.dll",
@@ -4186,7 +4194,7 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "3837D41CB3FAAF4B468EB77B4DC1928CAA14CE038C68FF95123C6149A08B5588",
+        "sha256": "3F4887EB23AE08FB20A3BFF1167854C11C4646B3FC7D0442DE5A2544100FD9EE",
         "tamanho": 2982400
       },
       {
@@ -4197,5 +4205,5 @@
       }
     ]
   },
-  "gerado": "2026-11-29 13:34"
+  "gerado": "2026-11-30 01:29"
 }
