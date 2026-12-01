@@ -3,6 +3,30 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "arsenal-criar-video-fila-01-12",
+      "data": "2026-12-01",
+      "titulo": "Arsenal: Criar vídeo numa entrada só e fila mais útil",
+      "titulo_en": "Arsenal: Create video in one place and a more useful queue",
+      "texto": "Criar vídeo agora tem uma entrada só: Fotos narradas ou Animado em código, e o lote virou um modo (Um vídeo / Vários de uma vez). O que fica pronto continua na fila com miniatura, Copiar, Abrir pasta e arrastar. Entraram também o botão Abrir pasta onde o Arsenal salva, Sem fundo → Melhorar qualidade, várias imagens de uma vez no Melhorar, a foto do canal no perfil, o login no navegador com limite e Cancelar, e tarefa dispensada que não volta mais.",
+      "texto_en": "Create video now has a single entry: Narrated photos or Animated in code, and the batch became a mode (One video / Several at once). Finished items stay in the queue with a thumbnail, Copy, Open folder and drag. Also in: an Open folder button wherever Arsenal saves, No background → Improve quality, several images at once in Improve, the channel photo on the profile, browser login with a time limit and Cancel, and dismissed tasks no longer come back."
+    },
+    {
+      "id": "edita-pausas-claude-30-11",
+      "data": "2026-11-30",
+      "titulo": "Edita san: a Claude decide cada pausa e tela nova",
+      "titulo_en": "Edita san: Claude decides each pause, and a new screen",
+      "texto": "A Claude decide cada pausa pelo que você fala antes e depois, e o silêncio em dúvida sai. Você escolhe o que fazer (só decupar, com legendas ou completo) e vê a lista do que vai para o VEGAS antes de aplicar; os marcadores agora são opcionais. A tela ficou mais limpa e cabe sem rolar, e dá para pedir mudanças finas conversando.",
+      "texto_en": "Claude decides each pause from what you say before and after it, and doubtful silence is cut. You choose what to do (cut only, with captions or full) and see the list of what goes to VEGAS before applying; markers are now optional. The screen is cleaner and fits without scrolling, and you can ask for fine changes by chatting."
+    },
+    {
+      "id": "foco-modos-pilula-30-11",
+      "data": "2026-11-30",
+      "titulo": "Foco san: modos refeitos e recado em pílula",
+      "titulo_en": "Foco san: redone modes and pill messages",
+      "texto": "Modo simples novo, sem o vão, com cartões; o simples de antes continua no botão direito. O modo gamer foi refeito em cartões (este vídeo, nível, hoje, foco). Nova opção Cor do texto (degradê, cor da marca ou branco). Os recados agora aparecem numa pílula pequena, sem cobrir a agulha nem o relógio.",
+      "texto_en": "New simple mode without the gap, in cards; the old simple mode is still on right-click. Gamer mode was redone in cards (this video, level, today, focus). New Text color option (gradient, brand color or white). Messages now show in a small pill, never covering the needle or the clock."
+    },
+    {
       "id": "arsenal-busca-discord-30-11",
       "data": "2026-11-30",
       "titulo": "Arsenal: busca mais limpa e Discord em 20 MB",
@@ -3346,8 +3370,8 @@
         {
           "caminho": "extensoes/San/FocoSan.dll",
           "destino": "ext",
-          "sha256": "DC0662AB621A865C822B22BE1C533B7188E578B95438C2728B9FD70C1EE20199",
-          "tamanho": 157696
+          "sha256": "0FE8420A88523FBCEC965891661E643426C794E25D50DE1AB818153128CE9377",
+          "tamanho": 174592
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3356,7 +3380,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-27"
+      "data": "2026-11-30"
     },
     {
       "id": "camera",
@@ -3493,8 +3517,8 @@
         {
           "caminho": "extensoes/San/EditorSan.dll",
           "destino": "ext",
-          "sha256": "873B9462F890847BE134EE23E1B6F3932537970FE811F81EEB84D32A89E7ACC0",
-          "tamanho": 9999872
+          "sha256": "FF8A2D32093F2E9CF9D47683F2F1E2F431B8F32AC2ACDF46A96F9BDEDAB5240C",
+          "tamanho": 10052608
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3503,7 +3527,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-28"
+      "data": "2026-11-30"
     },
     {
       "id": "volume",
@@ -3945,8 +3969,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "43B761B9A8CD9B6683571CFDD50F7FF5A726DE65A24FA7F1BA0467E7ACED50A3",
-          "tamanho": 1567232
+          "sha256": "7A49A5A6C0CF9D8518C603131F409174991C9677E1810DE20D718C76386FFC3F",
+          "tamanho": 1591808
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -3957,13 +3981,13 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Audio.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "0DED04EBBC6890ED57C1DFF4E9806F5D42A6F75F7C67BA0FD19DB1C2B5004CEA",
+          "sha256": "4FC23FB1EE0FD5AC8DF178F9A521B19923D0AD3509E425AF5FF9CAC389D8F45E",
           "tamanho": 215040
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Canal.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "939EE129062290293DC01A4B001E023D3EEF1E8956347B4E18D19E86EB0128F4",
+          "sha256": "B06E3C74E633A4F812C83F9BB55ACD06B2927239A29E7EEB3B7697032843E5E2",
           "tamanho": 606208
         },
         {
@@ -3981,8 +4005,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Conexoes.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "9063F5E2390C4991A07794817E9BAC85B6F8380FBE4AF4744B4C15624CD09D89",
-          "tamanho": 122368
+          "sha256": "B15207F6928DD321E9F193C7EA9FBC64A7AE5A47D27E50C4816D6AEAD6843745",
+          "tamanho": 156160
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Conversor.dll",
@@ -3999,8 +4023,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Edita.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "4044D817DFC273CBEF276FF000367F731A89739F6A47D4275F80ADB11E6360E6",
-          "tamanho": 3283456
+          "sha256": "A5B70C78A73B3416BCF6F0CB7010234F9B49CEF13DF4296250DCB7EB8F37081C",
+          "tamanho": 3301888
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Estilos.dll",
@@ -4017,32 +4041,32 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Fala.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "AFC5D4756EF4EB98F3BB1F967616118286EDFC3615FD8D9685D25230EC6776EC",
-          "tamanho": 2065920
+          "sha256": "D42176EBA97B58C0B88AAE922A92AEB7C6C9A36DF32119CE76DE121C9911746B",
+          "tamanho": 2066432
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Filmes.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "CD1CE40A2B4667616B85EC5994ABDE0294FC0E9A76956F5934E72DDF1B3FD1E7",
-          "tamanho": 2538496
+          "sha256": "58E2EC2C305E3B68836752342C2F2333F3967461ECFFDFBB93D58BF5CFF5AA94",
+          "tamanho": 2540544
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Ia.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "37163AA08EE7919E822C2779EAD070D3D4ACB09788063FAB64BDD090AF76D263",
-          "tamanho": 403456
+          "sha256": "475319C86483345898C740EF86F9A36878D72DBCCE0241F62414A9BDBC3E5C26",
+          "tamanho": 412672
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Painel.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "945D403BE5670E6B8F241058B196114D162A1F1B95EA68268AAC79A4B8569250",
-          "tamanho": 1290240
+          "sha256": "AE3013E94D182078DCA4C24B17627762A67484C4E7A5BBDC1427F89EA5C2F3AD",
+          "tamanho": 1295360
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Postar.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "D2ED645439D2F916A65F0A97738BE9ACD9F8EB8A40A51CA31701D8D7DD57A48D",
-          "tamanho": 369152
+          "sha256": "B1EC20869CCF9726A95A3E5A0B4653224054A2B6F255C56C45898EF562A90E45",
+          "tamanho": 370176
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Radar.dll",
@@ -4105,7 +4129,7 @@
           "tamanho": 160216
         }
       ],
-      "data": "2026-11-29"
+      "data": "2026-12-01"
     },
     {
       "id": "prompter",
@@ -4194,8 +4218,8 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "3F4887EB23AE08FB20A3BFF1167854C11C4646B3FC7D0442DE5A2544100FD9EE",
-        "tamanho": 2982400
+        "sha256": "42F039420492983DC25DF6317A09FA9F64D14F987FE19540594D3B0016DDE686",
+        "tamanho": 2983936
       },
       {
         "caminho": "san-app/San App.exe.config",
@@ -4205,5 +4229,5 @@
       }
     ]
   },
-  "gerado": "2026-11-30 01:29"
+  "gerado": "2026-12-01 19:35"
 }
