@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "arsenal-canais-passos-02-12",
+      "data": "2026-12-02",
+      "titulo": "Arsenal: canais em 5 passos, fila de produção e memes no jeito do DropEasy",
+      "titulo_en": "Arsenal: channels in 5 steps, production queue and memes the DropEasy way",
+      "texto": "O lado Canais virou 5 passos numerados (Ideias, Moldes, Produção, Engajamento, Painel). Achar ideias mostra uma grade com o selo do que fugiu da média do canal; a Fila de produção mostra cada vídeo do roteiro à thumb, com Tentar de novo no erro; os moldes do canal levam edição, ritmo, música, legenda e thumb para o lote. Entraram também os Primeiros passos, os números de todos os canais num lugar só, o tema Claro refeito, novos estilos de vídeo e Memes, GIFs e sons no jeito do DropEasy (Favoritos, filtros em botões, Grade/Faixas/Lista).",
+      "texto_en": "The Channels side is now 5 numbered steps (Ideas, Templates, Production, Engagement, Dashboard). Find ideas shows a grid with a badge on what beat the channel's average; the Production queue shows each video from script to thumbnail, with Try again on errors; channel templates carry editing, pacing, music, captions and thumbnail into the batch. Also new: First steps, the numbers of every channel in one place, a redone Light theme, new video styles, and Memes, GIFs and sounds the DropEasy way (Favorites, filter buttons, Grid/Strips/List)."
+    },
+    {
       "id": "organizador-compactar-02-12",
       "data": "2026-12-02",
       "titulo": "Organizador: Compactar as tracks",
@@ -3977,8 +3985,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "7A49A5A6C0CF9D8518C603131F409174991C9677E1810DE20D718C76386FFC3F",
-          "tamanho": 1591808
+          "sha256": "912E9D7EE06B794592E058794CA198AF19F806A903E6412AA90F18F1F9466021",
+          "tamanho": 1635840
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -3995,8 +4003,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Canal.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "B06E3C74E633A4F812C83F9BB55ACD06B2927239A29E7EEB3B7697032843E5E2",
-          "tamanho": 606208
+          "sha256": "3CE61A58729E5FB6FC0B54EF8C2DE4A1BC7B8B1F5E87B33A5AF79E8D9B4EDCB8",
+          "tamanho": 610816
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Cerebro.dll",
@@ -4007,14 +4015,14 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Claude.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "F1D9A3A4B0757229C62E6F0060D6FE7A433FBC6968A6CDC8D70968260F1412BA",
-          "tamanho": 547840
+          "sha256": "C049D8CB821A8616212634C1764D7D65926B0C2F17D4702393807EE5E9B07770",
+          "tamanho": 553984
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Conexoes.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "B15207F6928DD321E9F193C7EA9FBC64A7AE5A47D27E50C4816D6AEAD6843745",
-          "tamanho": 156160
+          "sha256": "9C885791D97E29A84FEA0B18FBCA3816E5E95C2E57AF3E020ADD67C909CC015A",
+          "tamanho": 160256
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Conversor.dll",
@@ -4031,8 +4039,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Edita.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "A5B70C78A73B3416BCF6F0CB7010234F9B49CEF13DF4296250DCB7EB8F37081C",
-          "tamanho": 3301888
+          "sha256": "AB388F5CD8609ED8834B08169CE143045D8A1602030554C38421359C5A341952",
+          "tamanho": 3307520
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Estilos.dll",
@@ -4055,8 +4063,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Filmes.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "58E2EC2C305E3B68836752342C2F2333F3967461ECFFDFBB93D58BF5CFF5AA94",
-          "tamanho": 2540544
+          "sha256": "92C9F3158879B1E665A6C237973173C1F59A80BFF706C90DE9DDD98A76FBA6AA",
+          "tamanho": 2546688
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Ia.dll",
@@ -4067,26 +4075,26 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Painel.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "AE3013E94D182078DCA4C24B17627762A67484C4E7A5BBDC1427F89EA5C2F3AD",
-          "tamanho": 1295360
+          "sha256": "78994CE77CFE86C3564B6D4B7FF70E05FC3BBC9E5725F3C521CC2EDE4E2BB731",
+          "tamanho": 1528832
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Postar.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "B1EC20869CCF9726A95A3E5A0B4653224054A2B6F255C56C45898EF562A90E45",
+          "sha256": "9DC39A06B3A1EDBEF3243EB1F8E49AD3A500A8E12B9CB1F15B2CE452D3A78820",
           "tamanho": 370176
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Radar.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "94FA166C2B8D4FFE4DC1B73B3733A80246A2D4284839B6A2B85A92F94A17E93D",
-          "tamanho": 825856
+          "sha256": "E0860E335DED3B21F4BE710A26EFF6725690AE16D96886AD5A4438D2725BA6B7",
+          "tamanho": 826880
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Thumb.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "ECEDE72426BE00D984B4FD3751A5DB20E910DB6F2DAA41F005E3AA2EF854BDFD",
-          "tamanho": 1240576
+          "sha256": "5BC071ED73FC58EA2645412201CF67541F43632050FEA436F72D265A893B4AD9",
+          "tamanho": 1243648
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.VideoIA.dll",
@@ -4137,7 +4145,7 @@
           "tamanho": 160216
         }
       ],
-      "data": "2026-12-01"
+      "data": "2026-12-02"
     },
     {
       "id": "prompter",
@@ -4237,5 +4245,5 @@
       }
     ]
   },
-  "gerado": "2026-12-02 20:36"
+  "gerado": "2026-12-02 20:42"
 }
