@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "organizador-compactar-02-12",
+      "data": "2026-12-02",
+      "titulo": "Organizador: Compactar as tracks",
+      "titulo_en": "Organizer: Compact tracks",
+      "texto": "Na folha das tracks entrou o Compactar: os eventos de uma track com pouca coisa vão para as outras tracks da mesma categoria, onde há espaço, e a track vazia sai. O vídeo fica igual (testado no VEGAS 2026). Antes de aplicar, o mapa colorido mostra o Agora e o Depois. Tudo num passo só de desfazer.",
+      "texto_en": "The tracks sheet now has Compact: the events of a nearly empty track move to the other tracks of the same category where there is room, and the empty track goes away. The video stays the same (tested in VEGAS 2026). Before applying, the colored map shows Now and After. All in a single undo step."
+    },
+    {
       "id": "arsenal-criar-video-fila-01-12",
       "data": "2026-12-01",
       "titulo": "Arsenal: Criar vídeo numa entrada só e fila mais útil",
@@ -3034,8 +3042,8 @@
         {
           "caminho": "extensoes/San/OrganizadorSan.dll",
           "destino": "ext",
-          "sha256": "586F42D8BD476E54C74ED8A70A8A96BD4FEF63DA086ED919703607BF7BD1D3C2",
-          "tamanho": 6969344
+          "sha256": "F75F88A5A231E63229B11EB83CDB0347BF15CBCF7B5C0A121CF53E1F1CCBAC9D",
+          "tamanho": 7027200
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3046,7 +3054,7 @@
       ],
       "aviso": "A busca pelo que aparece baixa uma IA (~900 MB) pelo próprio painel, só se você quiser usar.",
       "aviso_en": "Searching by what shows up downloads an AI (~900 MB) from the panel, only if you want to use it.",
-      "data": "2026-11-27"
+      "data": "2026-12-02"
     },
     {
       "id": "proxy",
@@ -4229,5 +4237,5 @@
       }
     ]
   },
-  "gerado": "2026-12-01 19:35"
+  "gerado": "2026-12-02 20:36"
 }
