@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "transicoes-painel-baixo-03-12",
+      "data": "2026-12-03",
+      "titulo": "Transições san: painel baixo sem aperto",
+      "titulo_en": "Transições san: no more cramped short panel",
+      "texto": "Com o painel baixo no VEGAS, ele abre com o Ajustar fechado e as transições à vista. As opções rolam por dentro e o botão grande fica sempre na tela.",
+      "texto_en": "When the panel is short in VEGAS, it opens with Adjust closed and the transitions in view. The options scroll inside and the big button is always on screen."
+    },
+    {
       "id": "recorte-trocar-take-03-12",
       "data": "2026-12-03",
       "titulo": "Recorte: Trocar take para qualquer imagem",
@@ -3914,8 +3922,8 @@
         {
           "caminho": "extensoes/San/TransicoesPainel.dll",
           "destino": "ext",
-          "sha256": "BA607B2D8A771E75F6B6B496421598A3762124067A13CCE17BAD7B97703C288D",
-          "tamanho": 3174400
+          "sha256": "F7EC58E053F0511FF6677239D56A81DCB01EE4A4F68B4AC332D7DD422BB1DC93",
+          "tamanho": 3175424
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3924,7 +3932,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-29"
+      "data": "2026-12-03"
     },
     {
       "id": "arsenal",
@@ -4261,5 +4269,5 @@
       }
     ]
   },
-  "gerado": "2026-12-03T17:47:13-03:00"
+  "gerado": "2026-12-03T17:49:11-03:00"
 }
