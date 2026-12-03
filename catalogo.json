@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "recorte-trocar-take-03-12",
+      "data": "2026-12-03",
+      "titulo": "Recorte: Trocar take para qualquer imagem",
+      "titulo_en": "Recorte: Replace take for any image",
+      "texto": "Imagem que veio do DropEasy, colada ou de um arquivo agora também tem \"Trocar take\": selecione o evento na timeline e ela vira um take novo dele (o antigo continua em Take). Os botões + Timeline, + Arquivo e + Project Media ficaram mais visíveis.",
+      "texto_en": "Images from DropEasy, pasted or from a file now also get \"Replace take\": select the event on the timeline and it becomes a new take of it (the old one stays under Take). The + Timeline, + File and + Project Media buttons are easier to spot."
+    },
+    {
       "id": "arsenal-biblioteca-estilos-02-12",
       "data": "2026-12-02",
       "titulo": "Arsenal: biblioteca com todos os estilos",
@@ -1481,8 +1489,8 @@
         {
           "caminho": "extensoes/San/RecorteSan.dll",
           "destino": "ext",
-          "sha256": "705A0B81C8CD071D8A13A6026429F08330540053D888701688B3C47F974A2409",
-          "tamanho": 682496
+          "sha256": "6321EC39F5E05E1F869DF83242D5A012CCD60CC90FEFEA0AF90887F89576E2C8",
+          "tamanho": 691200
         },
         {
           "caminho": "extensoes/San.dll",
@@ -2996,7 +3004,7 @@
         "nome": "RecorteSan.engine.txt",
         "texto": "{local}\\RecorteSan\\motor-pacote"
       },
-      "data": "2026-11-27"
+      "data": "2026-12-03"
     },
     {
       "id": "organizador",
@@ -4253,5 +4261,5 @@
       }
     ]
   },
-  "gerado": "2026-12-02 21:49"
+  "gerado": "2026-12-03T17:47:13-03:00"
 }
