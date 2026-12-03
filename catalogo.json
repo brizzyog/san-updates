@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "arsenal-biblioteca-estilos-02-12",
+      "data": "2026-12-02",
+      "titulo": "Arsenal: biblioteca com todos os estilos",
+      "titulo_en": "Arsenal: a library with every style",
+      "texto": "Todos os estilos de vídeo ficaram num lugar só (Prontos, Filmes em código, Dark Planner e os seus), com filtro pelo visual e botões no topo. O Filmes em código ganhou o mesmo filtro e um motor novo para os estilos de bonecos de palito.",
+      "texto_en": "Every video style is now in one place (Ready-made, Films in code, Dark Planner and your own), with a filter by look and buttons at the top. Films in code got the same filter and a new engine for the stick-figure styles."
+    },
+    {
       "id": "arsenal-canais-passos-02-12",
       "data": "2026-12-02",
       "titulo": "Arsenal: canais em 5 passos, fila de produção e memes no jeito do DropEasy",
@@ -4045,8 +4053,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Estilos.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "A293AE41AFDD61D455F5CE28CD928294607F2938483AF204E893C243E5735868",
-          "tamanho": 189440
+          "sha256": "B12831236AC93748526DF1E0A8C9125DD2D4FAE7F74E1570233F9F1A219F9AF8",
+          "tamanho": 213504
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Estudio.dll",
@@ -4063,8 +4071,8 @@
         {
           "caminho": "arsenal/ArsenalSan.Mod.Filmes.dll",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "92C9F3158879B1E665A6C237973173C1F59A80BFF706C90DE9DDD98A76FBA6AA",
-          "tamanho": 2546688
+          "sha256": "26ACF9C5E431799227140EA66EBBEB959A1E0B9C254430D6C726E8FE46D771D2",
+          "tamanho": 2553856
         },
         {
           "caminho": "arsenal/ArsenalSan.Mod.Ia.dll",
@@ -4234,8 +4242,8 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "42F039420492983DC25DF6317A09FA9F64D14F987FE19540594D3B0016DDE686",
-        "tamanho": 2983936
+        "sha256": "76399ECB562325A2D31F24529C69994DBFBA089D924460F34037B612202CF1CB",
+        "tamanho": 2984448
       },
       {
         "caminho": "san-app/San App.exe.config",
@@ -4245,5 +4253,5 @@
       }
     ]
   },
-  "gerado": "2026-12-02 20:42"
+  "gerado": "2026-12-02 21:49"
 }
