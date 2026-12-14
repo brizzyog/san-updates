@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "edita-silencio-luta-13-12",
+      "data": "2026-12-13",
+      "titulo": "Edita san: silêncio da partida fica",
+      "titulo_en": "Edita san: match silence stays",
+      "texto": "Quando a tela está se mexendo no meio da luta, o Edita não corta mais esse silêncio só porque a Claude sugeriu. Em vídeo de vitrine de jogo, escolha \"Silêncio durante o jogo: Deixa mais silêncio\" para cortar ainda menos.",
+      "texto_en": "When the screen is moving mid-fight, Edita no longer cuts that silence just because Claude suggested it. For game showcase videos, pick \"Silence during gameplay: Keep more silence\" to cut even less."
+    },
+    {
       "id": "volume-san-aposentado-13-12",
       "data": "2026-12-13",
       "titulo": "Volume san aposentado",
@@ -3554,8 +3562,8 @@
         {
           "caminho": "extensoes/San/EditorSan.dll",
           "destino": "ext",
-          "sha256": "56A0147DEDD5AD1A47D3AB2FCCCB7DEBE2616D617833971763EA4404407F47D4",
-          "tamanho": 10051584
+          "sha256": "7EF200F4F8F3648CA5D0B5A936E9C2B2D93AAB9D315A901884F3D04786EC7B40",
+          "tamanho": 10052096
         },
         {
           "caminho": "extensoes/San.dll",
@@ -4169,7 +4177,7 @@
       {
         "caminho": "san-app/San App.exe",
         "destino": "self",
-        "sha256": "193DB8C8855497D7FA71BE7E3BD7A119318CBE441A9610AAE0ABD4FF440F6460",
+        "sha256": "E5FFFE0196C972C2CCAD545F06C85437856FB5FD783AB48841D2BFB186C2566D",
         "tamanho": 2973696
       },
       {
@@ -4180,5 +4188,5 @@
       }
     ]
   },
-  "gerado": "2026-12-13 19:14"
+  "gerado": "2026-12-13 22:21"
 }
