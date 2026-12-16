@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "dropeasy-pinterest-limite-16-12",
+      "data": "2026-12-16",
+      "titulo": "DropEasy san: aviso quando o Pinterest limita",
+      "titulo_en": "DropEasy san: notice when Pinterest limits searches",
+      "texto": "O Pinterest às vezes limita as buscas de quem não tem conta. Agora o DropEasy avisa quantos minutos esperar em vez de ficar dando erro, e mostra o que já tinha encontrado.",
+      "texto_en": "Pinterest sometimes limits searches without an account. DropEasy now says how many minutes to wait instead of failing over and over, and shows what it had already found."
+    },
+    {
       "id": "edita-silencio-luta-13-12",
       "data": "2026-12-13",
       "titulo": "Edita san: silêncio da partida fica",
@@ -1360,8 +1368,8 @@
         {
           "caminho": "extensoes/San/DropEasySan.dll",
           "destino": "ext",
-          "sha256": "F81AF2064F79ABEC5413FFE64D703DD22DCDD85DBBAF2F70645695446F90ECB7",
-          "tamanho": 854528
+          "sha256": "AC2A9C90224EBD7EB0163454FFB1AFA5475B8C44ED3C6E0D703A2D5C8E9470D4",
+          "tamanho": 855552
         },
         {
           "caminho": "extensoes/San.dll",
@@ -1370,7 +1378,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-28"
+      "data": "2026-12-16"
     },
     {
       "id": "upscale",
@@ -4188,5 +4196,5 @@
       }
     ]
   },
-  "gerado": "2026-12-13 22:21"
+  "gerado": "2026-12-16 16:21"
 }
