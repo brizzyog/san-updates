@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "boil-san-27-12",
+      "data": "2026-12-27",
+      "titulo": "Novo: Boil san",
+      "titulo_en": "New: Boil san",
+      "texto": "Plugin de efeito que faz texto, PNG ou vídeo parecer stop motion: a borda treme como se cada quadro tivesse sido recortado de novo. São 9 ruídos, 15 prontos e controle de força, frequência e trocas por segundo. Fica em Efeitos de vídeo › Slayer san › Boil san.",
+      "texto_en": "An effect plugin that makes text, PNG or video look like stop motion: the edge shakes as if every frame had been cut out again. 9 noises, 15 presets, and control of strength, frequency and changes per second. Find it in Video FX › Slayer san › Boil san."
+    },
+    {
       "id": "dropeasy-pinterest-limite-16-12",
       "data": "2026-12-16",
       "titulo": "DropEasy san: aviso quando o Pinterest limita",
@@ -1286,7 +1294,8 @@
         "santools",
         "camera",
         "foco",
-        "transicoes"
+        "transicoes",
+        "boil"
       ],
       "descricao": "A decupagem e as sugestões de edição, e qualquer efeito num atalho.",
       "descricao_en": "Rough cut and edit suggestions, and any effect one shortcut away."
@@ -3862,6 +3871,68 @@
       "data": "2026-12-03"
     },
     {
+      "id": "boil",
+      "nome": "Boil san",
+      "versao": "1.0.0",
+      "tipo": "plugin",
+      "cor": "#ff8a14",
+      "dados": [
+        "StopMotionSan"
+      ],
+      "resumo": "Faz texto, PNG ou vídeo parecer stop motion: a borda entorta e muda de desenho poucas vezes por segundo.",
+      "resumo_en": "Makes text, PNG or video look like stop motion: the edge bends and changes drawing a few times per second.",
+      "descricao": "O efeito que os animadores chamam de \"boil\" ou \"line boil\": a imagem fica no lugar, mas o contorno treme como se cada quadro tivesse sido recortado ou desenhado de novo. São 9 ruídos (Referência, Papel recortado, Desenho à mão, Massinha, Lápis nervoso, Fios, Ondas, Blocos e Linhas de TV) e 15 prontos. Dá para mudar a força, a frequência do ruído, as trocas por segundo e quantos desenhos se revezam, fazer a peça pular e girar, e segurar o vídeo no mesmo ritmo. Leve, sem precisar de vídeo de ruído na timeline.",
+      "descricao_en": "The effect animators call \"boil\" or \"line boil\": the image stays in place, but the outline shakes as if every frame had been cut out or drawn again. There are 9 noises (Reference, Cut paper, Hand drawn, Clay, Nervous pencil, Threads, Waves, Blocks and TV lines) and 15 presets. Change the strength, noise frequency, changes per second and how many drawings take turns, make the piece jump and rotate, and hold the video at the same pace. Lightweight, with no noise video needed on the timeline.",
+      "onde": "Efeitos de vídeo › Slayer san › Boil san",
+      "onde_en": "Video FX › Slayer san › Boil san",
+      "atalhos": [
+        [
+          "Arrastar para o texto ou PNG",
+          "aplica como qualquer efeito"
+        ],
+        [
+          "Miniaturas",
+          "15 prontos, do suave ao forte"
+        ],
+        [
+          "Variação",
+          "números diferentes para dois textos não tremerem iguais"
+        ]
+      ],
+      "atalhos_en": [
+        [
+          "Drag onto the text or PNG",
+          "applies like any effect"
+        ],
+        [
+          "Thumbnails",
+          "15 presets, from soft to strong"
+        ],
+        [
+          "Variation",
+          "different numbers so two texts don't shake alike"
+        ]
+      ],
+      "aviso": "É um plugin: o Windows pede permissão de administrador para instalar (só nessa hora).",
+      "aviso_en": "It's a plugin: Windows asks for administrator permission to install it (only at that moment).",
+      "combina": [],
+      "arquivos": [
+        {
+          "caminho": "boil/StopMotionSan.ofx.bundle/Contents/Resources/com.slayersan.stopmotion.png",
+          "destino": "ofx",
+          "sha256": "E6C523B5881766FFFBEFA36FF0530FDD7D0D3BEEC2E2D1AF42422C3728ADC6DE",
+          "tamanho": 11587
+        },
+        {
+          "caminho": "boil/StopMotionSan.ofx.bundle/Contents/Win64/StopMotionSan.ofx",
+          "destino": "ofx",
+          "sha256": "A4A4ACE7A3D5F68DB12ADF16E863E9F589DA0E3CF7E0CF36B64617CCED8CB2A9",
+          "tamanho": 848384
+        }
+      ],
+      "data": "2026-12-27"
+    },
+    {
       "id": "arsenal",
       "nome": "Arsenal san",
       "versao": "1.0.0",
@@ -4196,5 +4267,5 @@
       }
     ]
   },
-  "gerado": "2026-12-16 16:21"
+  "gerado": "2026-12-27 02:24"
 }
