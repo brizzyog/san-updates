@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "boil-san-fps-27-12",
+      "data": "2026-12-27",
+      "titulo": "Boil san: certo em qualquer fps",
+      "titulo_en": "Boil san: right at any fps",
+      "texto": "As trocas por segundo agora saem iguais em qualquer fps de projeto (24, 25, 30, 50, 60…), e o efeito se ajusta sozinho se você mudar o fps do projeto ou do render. \"Segurar o vídeo junto\" também ficou certo com vídeo de outro fps. Em projeto de 24 ou 25 fps, os efeitos que você já aplicou podem mudar um pouco de ritmo.",
+      "texto_en": "Changes per second now come out the same at any project fps (24, 25, 30, 50, 60…), and the effect adapts by itself if you change the project or render fps. \"Hold the video too\" is also right with video of a different fps. In 24 or 25 fps projects, effects you already applied may change pace slightly."
+    },
+    {
       "id": "boil-san-27-12",
       "data": "2026-12-27",
       "titulo": "Novo: Boil san",
@@ -3926,7 +3934,7 @@
         {
           "caminho": "boil/StopMotionSan.ofx.bundle/Contents/Win64/StopMotionSan.ofx",
           "destino": "ofx",
-          "sha256": "A4A4ACE7A3D5F68DB12ADF16E863E9F589DA0E3CF7E0CF36B64617CCED8CB2A9",
+          "sha256": "D661DF8A5EB3B095BE64A11A0A5581B379D55F9D971E01B4317AFFC077ADD57F",
           "tamanho": 848384
         }
       ],
@@ -4267,5 +4275,5 @@
       }
     ]
   },
-  "gerado": "2026-12-27 02:24"
+  "gerado": "2026-12-27 03:41"
 }
