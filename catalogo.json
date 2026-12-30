@@ -3,6 +3,38 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "dropeasy-google-pinterest-29-12",
+      "data": "2026-12-29",
+      "titulo": "DropEasy san: Pinterest pelo Google e downloads",
+      "titulo_en": "DropEasy san: Pinterest through Google and downloads",
+      "texto": "Quando o Pinterest limita as buscas, as imagens e GIFs dele vêm pelo Google, na mesma aba. Imagem que o site não entrega baixa em versão pequena em vez de dar erro, e os botões não ficam mais cortados no card.",
+      "texto_en": "When Pinterest limits searches, its images and GIFs come through Google, in the same tab. An image the site will not deliver downloads in a small version instead of failing, and the buttons no longer get cut off on the card."
+    },
+    {
+      "id": "arsenal-links-trecho-29-12",
+      "data": "2026-12-29",
+      "titulo": "Arsenal san: vários links e trecho do YouTube",
+      "titulo_en": "Arsenal san: many links and YouTube clips",
+      "texto": "Aba nova \"Vários links\": cole tudo numa caixa grande (o link copiado entra sozinho) e clique em Baixar tudo. E quando o YouTube recusa só um trecho, o app baixa o vídeo inteiro e corta no seu PC.",
+      "texto_en": "New \"Many links\" tab: paste everything into one big box (copied links go in by themselves) and click Download all. And when YouTube refuses a clip, the app downloads the whole video and cuts it on your PC."
+    },
+    {
+      "id": "edita-som-marcadores-29-12",
+      "data": "2026-12-29",
+      "titulo": "Edita san: som da cena e marcadores",
+      "titulo_en": "Edita san: scene sound and markers",
+      "texto": "Som da cena (opcional) sugere poucas músicas e SFX que combinam com cada parte, e você escolhe de onde vem o som. E o marcador que você escreve na timeline, como \"impacto\", \"zoom\" ou \"corta\", vira sugestão sozinho. Nada entra sem você clicar em Aplicar.",
+      "texto_en": "Scene sound (optional) suggests a few songs and SFX that fit each part, and you choose where the sound comes from. And a marker you type on the timeline (in Portuguese), like \"impacto\", \"zoom\" or \"corta\", becomes a suggestion by itself. Nothing goes in until you click Apply."
+    },
+    {
+      "id": "timeline-grande-29-12",
+      "data": "2026-12-29",
+      "titulo": "Timeline grande sem travadas",
+      "titulo_en": "Big timelines without freezes",
+      "texto": "Organizador, Proxy, Foco, Recorte, Upscale e Edita agora leem a timeline aos poucos e param quando você mexe. Em projetos com milhares de eventos, o VEGAS não congela mais a cada corte por causa deles.",
+      "texto_en": "Organizador, Proxy, Foco, Recorte, Upscale and Edita now read the timeline in small steps and pause when you edit. In projects with thousands of events, they no longer freeze VEGAS at every cut."
+    },
+    {
       "id": "santools-sem-estilos-cor-27-12",
       "data": "2026-12-27",
       "titulo": "San Tools: sem Estilos e Cor",
@@ -1393,8 +1425,8 @@
         {
           "caminho": "extensoes/San/DropEasySan.dll",
           "destino": "ext",
-          "sha256": "AC2A9C90224EBD7EB0163454FFB1AFA5475B8C44ED3C6E0D703A2D5C8E9470D4",
-          "tamanho": 855552
+          "sha256": "DAD6D53B93CA772698A1ABEDBD69366E6A7DC0C1B12BDA33EFB23F480EF5EF82",
+          "tamanho": 859648
         },
         {
           "caminho": "extensoes/San.dll",
@@ -1403,7 +1435,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-12-16"
+      "data": "2026-12-29"
     },
     {
       "id": "upscale",
@@ -1465,8 +1497,8 @@
         {
           "caminho": "extensoes/San/UpscaleSan.dll",
           "destino": "ext",
-          "sha256": "E8732E8913F336DB86ED752BA06938E6572E7FDD0F99BAF93367C5EE7BA244A2",
-          "tamanho": 530944
+          "sha256": "50C6CC0BBF78E8C3A0B7E51FC6C305DF36F7ADBE0B26C2A0D6056E918FF79431",
+          "tamanho": 531456
         },
         {
           "caminho": "extensoes/San.dll",
@@ -1475,7 +1507,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-27"
+      "data": "2026-12-29"
     },
     {
       "id": "recorte",
@@ -1545,8 +1577,8 @@
         {
           "caminho": "extensoes/San/RecorteSan.dll",
           "destino": "ext",
-          "sha256": "6321EC39F5E05E1F869DF83242D5A012CCD60CC90FEFEA0AF90887F89576E2C8",
-          "tamanho": 691200
+          "sha256": "35CF5DC7285D6DBDD44EA87C06ADCBDEC4A9D139018B1A8F31BA0A679992D77A",
+          "tamanho": 693760
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3060,7 +3092,7 @@
         "nome": "RecorteSan.engine.txt",
         "texto": "{local}\\RecorteSan\\motor-pacote"
       },
-      "data": "2026-12-03"
+      "data": "2026-12-29"
     },
     {
       "id": "organizador",
@@ -3117,8 +3149,8 @@
         {
           "caminho": "extensoes/San/OrganizadorSan.dll",
           "destino": "ext",
-          "sha256": "7C65166FC257D2DB0D98BD3AB799EB9770E82AAC9C658821C42A487066244A71",
-          "tamanho": 7026176
+          "sha256": "EB156A3E4BF309F4DC15C343E5862494CA2C5747AD5B6E5B8B3FD79604751646",
+          "tamanho": 7033344
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3129,7 +3161,7 @@
       ],
       "aviso": "A busca pelo que aparece baixa uma IA (~900 MB) pelo próprio painel, só se você quiser usar.",
       "aviso_en": "Searching by what shows up downloads an AI (~900 MB) from the panel, only if you want to use it.",
-      "data": "2026-12-13"
+      "data": "2026-12-29"
     },
     {
       "id": "proxy",
@@ -3173,8 +3205,8 @@
         {
           "caminho": "extensoes/San/ProxySan.dll",
           "destino": "ext",
-          "sha256": "2E2126B598BA389828AF82F0D0C481A3CE7A69A9D9DA45177932CEE7FCA554EF",
-          "tamanho": 336384
+          "sha256": "6C1814FB4A6155847FE9F6D196591FAD96D384BF661C521EB844415430DB2C13",
+          "tamanho": 343552
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3183,7 +3215,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-27"
+      "data": "2026-12-29"
     },
     {
       "id": "notas",
@@ -3447,8 +3479,8 @@
         {
           "caminho": "extensoes/San/FocoSan.dll",
           "destino": "ext",
-          "sha256": "0FE8420A88523FBCEC965891661E643426C794E25D50DE1AB818153128CE9377",
-          "tamanho": 174592
+          "sha256": "810D38F4EF3E913705874E5823EBF18077AB033626377FEBC571882F56995C04",
+          "tamanho": 180224
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3457,7 +3489,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-11-30"
+      "data": "2026-12-29"
     },
     {
       "id": "camera",
@@ -3589,8 +3621,8 @@
         {
           "caminho": "extensoes/San/EditorSan.dll",
           "destino": "ext",
-          "sha256": "7EF200F4F8F3648CA5D0B5A936E9C2B2D93AAB9D315A901884F3D04786EC7B40",
-          "tamanho": 10052096
+          "sha256": "0BEBF0152F27735A74C844BA6F89A99E4AF0D032504D65318F21E9B0954AB531",
+          "tamanho": 10165248
         },
         {
           "caminho": "extensoes/San.dll",
@@ -3599,7 +3631,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-12-13"
+      "data": "2026-12-29"
     },
     {
       "id": "lacunas",
@@ -4017,8 +4049,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "912E9D7EE06B794592E058794CA198AF19F806A903E6412AA90F18F1F9466021",
-          "tamanho": 1635840
+          "sha256": "266A846E4D7AE19334B9D5ED262D0A251DB4178CCF7C91E24BFB93D4DACC6FD3",
+          "tamanho": 1660416
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -4177,7 +4209,7 @@
           "tamanho": 160216
         }
       ],
-      "data": "2026-12-02"
+      "data": "2026-12-29"
     },
     {
       "id": "prompter",
@@ -4277,5 +4309,5 @@
       }
     ]
   },
-  "gerado": "2026-12-27 23:00"
+  "gerado": "2026-12-29 22:53"
 }
