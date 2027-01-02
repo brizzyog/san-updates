@@ -3,6 +3,14 @@
   "atualizacoes": "https://raw.githubusercontent.com/brizzyog/san-updates/main/catalogo.json",
   "novidades": [
     {
+      "id": "bttv-busca-01-01",
+      "data": "2027-01-01",
+      "titulo": "DropEasy e Arsenal: busca do BTTV",
+      "titulo_en": "DropEasy and Arsenal: BTTV search",
+      "texto": "O BTTV fechou a busca para quem não tem conta. Agora aparece um aviso claro em vez do erro. Os emotes em alta continuam funcionando, com o campo vazio, e a aba 7TV continua buscando normalmente.",
+      "texto_en": "BTTV closed its search to people without an account. Now you see a clear message instead of the error. Trending emotes still work, with the box empty, and the 7TV tab still searches as usual."
+    },
+    {
       "id": "dropeasy-google-pinterest-29-12",
       "data": "2026-12-29",
       "titulo": "DropEasy san: Pinterest pelo Google e downloads",
@@ -1425,8 +1433,8 @@
         {
           "caminho": "extensoes/San/DropEasySan.dll",
           "destino": "ext",
-          "sha256": "DAD6D53B93CA772698A1ABEDBD69366E6A7DC0C1B12BDA33EFB23F480EF5EF82",
-          "tamanho": 859648
+          "sha256": "E14D784900EE18EE56778C88A3186AD25D02DF637D1DF5078689C6B8678E2FA6",
+          "tamanho": 860672
         },
         {
           "caminho": "extensoes/San.dll",
@@ -1435,7 +1443,7 @@
           "tamanho": 11264
         }
       ],
-      "data": "2026-12-29"
+      "data": "2027-01-01"
     },
     {
       "id": "upscale",
@@ -4049,8 +4057,8 @@
         {
           "caminho": "arsenal/Arsenal san.exe",
           "destino": "local:Programs\\Arsenal san",
-          "sha256": "266A846E4D7AE19334B9D5ED262D0A251DB4178CCF7C91E24BFB93D4DACC6FD3",
-          "tamanho": 1660416
+          "sha256": "4B53D11462DF7FDB6AE8947854F87A982B5F09642FFB10E88AA9960F5DBBF1C8",
+          "tamanho": 1661440
         },
         {
           "caminho": "arsenal/Arsenal san.exe.config",
@@ -4209,7 +4217,7 @@
           "tamanho": 160216
         }
       ],
-      "data": "2026-12-29"
+      "data": "2027-01-01"
     },
     {
       "id": "prompter",
@@ -4309,5 +4317,5 @@
       }
     ]
   },
-  "gerado": "2026-12-29 22:53"
+  "gerado": "2027-01-01 22:20"
 }
